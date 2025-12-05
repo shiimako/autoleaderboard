@@ -8,7 +8,7 @@ Plugin ini menyediakan sebuah blok Moodle yang berfungsi sebagai "pintu gerbang"
 * **Real-Time Updates**: Papan peringkat secara otomatis me-refresh datanya setiap 10 detik tanpa perlu memuat ulang halaman, menjaga kompetisi tetap hidup dan menarik.
 * **Antarmuka Bertab**: Pengguna dapat dengan mudah beralih antara leaderboard untuk **Seluruh Kursus** dan leaderboard untuk **setiap Grup** yang ada di dalam kursus.
 * **Blok Minimalis**: Blok yang ditampilkan di halaman kursus sangat bersih, hanya berisi satu tombol untuk mengakses halaman leaderboard utama, sehingga tidak mengganggu konten kursus.
-* **Mesin Peringkat Canggih**: Plugin ini sepenuhnya ditenagai oleh `local_leaderboard` sebagai sumber datanya, memanfaatkan sistem peringkat 3-lapis yang adil (Poin XP > Nilai Akhir > Waktu).
+* **Mesin Peringkat Canggih**: Plugin ini sepenuhnya ditenagai oleh `local_leaderboard` sebagai sumber datanya, memanfaatkan sistem peringkat 3-lapis yang adil (Nilai Akhir > Waktu > Poin XP).
 * **Tampilan Detail**: Menampilkan peringkat secara transparan dengan menyajikan kolom untuk Poin XP, Nilai, dan Waktu Pengumpulan secara terpisah.
 
 
